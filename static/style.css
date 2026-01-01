@@ -1,0 +1,10 @@
+body {
+    background linear-gradient(to right, #74ebd5, #acb6e5);
+    font-family 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.card {
+    background-color #ffffffcc;
+}
+.alert {
+    font-size 1.1rem;
+}
